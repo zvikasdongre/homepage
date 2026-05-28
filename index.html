@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Startpage</title>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+            rel="stylesheet"
+        />
+        <style type="text/tailwindcss">
+            @theme {
+                --font-bebas: "Bebas Neue", sans-serif;
+            }
+        </style>
+    </head>
+    <body class="flex items-center justify-center h-dvh">
+        <div class="absolute w-dvw h-dvh z-[-10]">
+            <div
+                class="absolute w-full h-full bg-[url(./background.png)] bg-cover bg-no-repeat"
+            ></div>
+            <div
+                class="absolute inset-0 flex items-center justify-center bg-[url(./background.png)] bg-cover bg-no-repeat mask-cover mask-no-repeat mask-[url(./background-mask.svg)]"
+            >
+                <h1
+                    class="border-30 px-12 text-white text-[200px] font-bold font-bebas"
+                >
+                    09:46 PM
+                </h1>
+            </div>
+        </div>
+    </body>
+</html>
